@@ -1,6 +1,11 @@
 # Hex-Cell-Holder
 A parametric OpenSCAD project to generate STLs models of hexagonal lithium cell holders, boxes, and caps to be 3d printed. 
 
+![Parametric](https://media.giphy.com/media/fBPInOvxaOiWQu1nSp/giphy.gif)
+![EBike battery pieces](https://i.imgur.com/O8yBjoj.jpg)
+![With Caps](https://i.imgur.com/ffPChFY.jpg)
+![Box](https://i.imgur.com/kKj4PKd.jpg)
+
 ## How does it work?
 Hex-Cell-Holder uses OpenSCAD to create solid 3D CAD objects. Openscad allows easy parametric configuration of a 3d model which means you don't need to be a coder to create a specific model that you need.
 
@@ -91,7 +96,4 @@ fit_test.scad generates holders to test fit which cell_dia to use for the holder
 
 # Bat scripts to generate stls
 Bat files are added to quickly generate multiple stls. This saves a lot of time by not having to change part_type and part, rendering, and then exporting as an stl for each piece.
-
-
-
 
